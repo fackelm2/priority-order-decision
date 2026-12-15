@@ -44,9 +44,9 @@ optional arguments:
 
 
 ### Examples
-I want to learn something about Python, Amazon AWS Cloud, Malware Analysis and Android - but with what should i begin?
+I want to learn about Python, Amazon AWS Cloud, Malware Analysis, and Android, but where should I start?
 <pre>
-priority-order-decision.py python aws android malware_analysis
+uv run priority-order-decision python aws android malware_analysis
 task 1 : malware_analysis
 task 2 : android
 enter more important task 1 or 2: 2
