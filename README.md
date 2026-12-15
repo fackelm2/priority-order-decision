@@ -11,7 +11,7 @@ git clone https://github.com/fackelm2/priority-order-decision
 uv run priority-order-decision
 ```
 
-falls du uv nicht verwendest
+if you do not use uv
 ```sh 
 python3 -m venv .venv
 source .venv/bin/activate
