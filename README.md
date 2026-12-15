@@ -8,13 +8,20 @@ Enter your tasks or task list, answer which task to prioritise and get the prior
 
 ```sh 
 git clone https://github.com/fackelm2/priority-order-decision
-cd df.priority-order-decision
-df.priority-order-decision.py
+uv run priority-order-decision
+```
+
+falls du uv nicht verwendest
+```sh 
+python3 -m venv .venv
+source .venv/bin/activate
+pip install .
+priority-order-decision
 ```
 
 ### Usage Guide
 <pre>
-usage: priority-order-decision.py [-h] [-i INPUT_FILE] [-o OUTPUT_FILE] [-f {text,csv,html}] [-d] [-v] [--version] mytask [mytask ...]
+usage: priority-order-decision [-h] [-i INPUT_FILE] [-o OUTPUT_FILE] [-f {text,csv,html}] [-d] [-v] [--version] mytask [mytask ...]
 
 Options for command-line tool priority-order-decision.py
 
